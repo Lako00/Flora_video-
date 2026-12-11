@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.streamlit/secrets.toml
+data/
+*.sqlite*
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+models/
+.pytest_cache/

@@ -1,0 +1,6 @@
+[server]
+maxUploadSize = 100
+enableXsrfProtection = true
+[theme]
+base = "dark"
+primaryColor = "#5798D8"
